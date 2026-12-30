@@ -1,0 +1,77 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261230005228
+Username: LAPTOP-MUEVGDVS\legion
+RunAs User: LAPTOP-MUEVGDVS\legion
+Configuration Name: 
+Machine: LAPTOP-MUEVGDVS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\legion\Documents\ANT61_Embedded_Task\tests\test_parser\run_tokenizer_tests.ps1
+Process ID: 9520
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+clang version 23.1.8 (https://github.com/llvm/llvm-project.git 8bd1f7f0e77138b8a5a310dd1d74e74510aa32a3)
+Target: x86_64-w64-windows-gnu
+Thread model: posix
+InstalledDir: C:/Users/legion/AppData/Local/Temp/llvm-mingw-20261215-ucrt-x86_64/bin
+Configuration file: C:/Users/legion/AppData/Local/Temp/llvm-mingw-20261215-ucrt-x86_64/bin/x86_64-w64-windows-gnu.cfg
+release flags: -std=c11 -Wall -Wextra -Wconversion -Werror -Icomponents/expression_parser/include -Icomponents/expression_parser -O3 -DNDEBUG
+58 named directed tests passed
+cases=320 distinct=319 passed=320 failed=0 exact=116
+max_absolute=3.8478521676166484e+112 max_relative=7.585492431029733e-15 worst_relative_input=.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001
+=== Parser Interface Verification ===
+
+Maximum expression length: 128 bytes
+Maximum tokens: 128
+sizeof(double): 8 bytes
+sizeof(token_type_t): 4 bytes
+sizeof(token_t): 16 bytes
+Alignment of token_t: 8 bytes
+sizeof(parser_error_t): 16 bytes
+Infix array: 2048 bytes
+Postfix array: 2048 bytes
+Operator stack: 512 bytes
+Operand stack: 1024 bytes
+Total workspace: 5648 bytes
+
+All compile-time interface checks passed.
+san flags: -std=c11 -Wall -Wextra -Wconversion -Werror -Icomponents/expression_parser/include -Icomponents/expression_parser -O1 -g -fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer
+58 named directed tests passed
+cases=320 distinct=319 passed=320 failed=0 exact=116
+max_absolute=3.8478521676166484e+112 max_relative=7.585492431029733e-15 worst_relative_input=.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001
+=== Parser Interface Verification ===
+
+Maximum expression length: 128 bytes
+Maximum tokens: 128
+sizeof(double): 8 bytes
+sizeof(token_type_t): 4 bytes
+sizeof(token_t): 16 bytes
+Alignment of token_t: 8 bytes
+sizeof(parser_error_t): 16 bytes
+Infix array: 2048 bytes
+Postfix array: 2048 bytes
+Operator stack: 512 bytes
+Operand stack: 1024 bytes
+Total workspace: 5648 bytes
+
+All compile-time interface checks passed.
+Demo: 4.25
+4.25
+Demo: .5
+0.5
+Demo: 5.
+5
+Demo: 0.1
+0.10000000000000001
+Demo: 1.2.3 (expected exit 1)
+PASS: Release and sanitizer directed, numerical and interface tests. Evidence: C:\Users\legion\Documents\ANT61_Embedded_Task\documentation\test_reports\tokenizer-evidence-20261230-005228-445
+**********************
+Windows PowerShell transcript end
+End time: 20261230005244
+**********************

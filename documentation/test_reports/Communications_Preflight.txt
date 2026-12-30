@@ -1,0 +1,34 @@
+PRELIMINARY FIXTURE PREFLIGHT ONLY — NOT USER PRODUCTION OR ESP32 RESULTS
+GCC 14.2.0. ASAN_OPTIONS=detect_leaks=0 for sanitizer run.
+
+=== RELEASE ===
+=== Communications independent verification ===
+PASS normal handshake, result/error, max payload, binary64, nonfinite rejection
+PASS lost handshake ACK, BUSY, lost result, identical retry, cached replay
+PASS conflicting active/cached ID, older IDs, zero ID, wrong session
+PASS repeated/new HELLO, old worker drain, stale completion, previous session, cancel undispatched
+PASS fragment splits, empty delimiters, frame timeout, oversize, CRC, concatenation, 141-byte wire
+PASS exact deadlines, three retries, exhaustion, recovery, handshake exhaustion, TX watchdog
+PASS stale/mismatched response, late cancellation, early completion, ID rollover, terminal protocol error
+PASS in-flight BUSY backpressure, deferred final, failed TX, cache replay after B recovery
+PASS failed job handoff rollback, no new job during final TX, old undelivered dispatch cancellation
+PASS explicit UART transport fault, partial frame discard, terminal failure, fresh session
+PASS argument/time bounds, 2000 mixed round trips, uint64 time and token saturation
+Context: 872 B; TX copy: 176 B; eval job: 136 B; outcome: 152 B
+ALL COMMUNICATIONS TESTS PASSED (67550 checks)
+
+=== ASAN/UBSAN ===
+=== Communications independent verification ===
+PASS normal handshake, result/error, max payload, binary64, nonfinite rejection
+PASS lost handshake ACK, BUSY, lost result, identical retry, cached replay
+PASS conflicting active/cached ID, older IDs, zero ID, wrong session
+PASS repeated/new HELLO, old worker drain, stale completion, previous session, cancel undispatched
+PASS fragment splits, empty delimiters, frame timeout, oversize, CRC, concatenation, 141-byte wire
+PASS exact deadlines, three retries, exhaustion, recovery, handshake exhaustion, TX watchdog
+PASS stale/mismatched response, late cancellation, early completion, ID rollover, terminal protocol error
+PASS in-flight BUSY backpressure, deferred final, failed TX, cache replay after B recovery
+PASS failed job handoff rollback, no new job during final TX, old undelivered dispatch cancellation
+PASS explicit UART transport fault, partial frame discard, terminal failure, fresh session
+PASS argument/time bounds, 2000 mixed round trips, uint64 time and token saturation
+Context: 872 B; TX copy: 176 B; eval job: 136 B; outcome: 152 B
+ALL COMMUNICATIONS TESTS PASSED (67550 checks)

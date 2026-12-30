@@ -1,0 +1,36 @@
+﻿# C:\Users\legion\AppData\Local\Temp\ant61-final-release\benchmark_packet_handling.exe 
+QPC 10000000 Hz, tick 100 ns, consecutive timer reads 37 ns/read
+Host packet size 140 alignment 4 offsets 0 1 4 8 10 11
+operation      size pattern mean_ns median_ns p95_ns min_ns max_ns
+CRC              9 -            41      41      42      41      42
+COBS-encode     11 nonzero      19      19      20      18      20
+COBS-decode     11 nonzero      15      15      15      14      15
+COBS-encode     11 zeros        25      25      25      24      26
+COBS-decode     11 zeros        22      22      23      21      23
+packet-encode    1 -            66      66      67      66      67
+packet-decode    1 -            72      71      72      71     163
+CRC             32 -           143     143     144     143     144
+COBS-encode     32 nonzero      49      48      49      47     126
+COBS-decode     32 nonzero      31      31      31      30      31
+COBS-encode     32 zeros        58      58      58      57      59
+COBS-decode     32 zeros        40      40      40      39      40
+packet-encode   32 -           266     264     265     264     355
+packet-decode   32 -           246     245     245     244     310
+CRC             64 -           274     271     286     270     347
+COBS-encode     64 nonzero      86      86      87      86      87
+COBS-decode     64 nonzero      53      53      54      53      54
+COBS-encode     64 zeros       103     102     103     102     166
+COBS-decode     64 zeros        66      66      67      66      67
+packet-encode   64 -           464     445     445     444    2181
+packet-decode   64 -           424     411     413     411    1128
+CRC            137 -           581     579     580     579     655
+COBS-encode    139 nonzero     198     197     198     197     255
+COBS-decode    139 nonzero     126     125     126     125     186
+COBS-encode    139 zeros       256     212     215     212    4499
+COBS-decode    139 zeros       154     138     138     137    1671
+packet-encode  128 -           862     876     877     829     938
+packet-decode  128 -           827     813     910     776    2381
+round-trip       0 -           122     121     123     121     129
+round-trip      32 -           483     482     483     481     537
+round-trip     128 -          1635    1606    1699    1601    2920
+Exit code: 0

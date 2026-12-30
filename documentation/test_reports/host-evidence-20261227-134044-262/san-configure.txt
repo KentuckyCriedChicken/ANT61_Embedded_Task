@@ -1,0 +1,5 @@
+﻿# cmake -S C:\Users\legion\Documents\ANT61_Embedded_Task/tests/test_packets -B C:\Users\legion\AppData\Local\Temp\ant61-final-san -G Ninja -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS=-fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer
+-- Configuring done (1.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/legion/AppData/Local/Temp/ant61-final-san
+Exit code: 0

@@ -1,0 +1,12 @@
+﻿# cmake -S C:\Users\legion\Documents\ANT61_Embedded_Task/tests/test_packets -B C:\Users\legion\AppData\Local\Temp\ant61-final-san -G Ninja -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS=-fsanitize=address,undefined -fno-sanitize-recover=all -fno-omit-frame-pointer
+-- The C compiler identification is Clang 23.1.8
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Users/legion/AppData/Local/Temp/llvm-mingw-20261215-ucrt-x86_64/bin/clang.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found Python3: C:/Python314/python.exe (found suitable version "3.14.7", minimum required is "3.9") found components: Interpreter
+-- Configuring done (2.6s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/legion/AppData/Local/Temp/ant61-final-san
+Exit code: 0

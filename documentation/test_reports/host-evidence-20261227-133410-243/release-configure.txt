@@ -1,0 +1,5 @@
+﻿# cmake -S C:\Users\legion\Documents\ANT61_Embedded_Task/tests/test_packets -B C:\Users\legion\AppData\Local\Temp\ant61-final-release -G Ninja -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS=
+-- Configuring done (1.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/legion/AppData/Local/Temp/ant61-final-release
+Exit code: 0

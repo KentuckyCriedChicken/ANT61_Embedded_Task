@@ -1,0 +1,5 @@
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/error_handler/error_handler.c:175:21:normalise_code	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/error_handler/error_handler.c:187:14:error_describe	64	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/error_handler/error_handler.c:205:13:error_code_name	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/error_handler/error_handler.c:213:14:error_from_parser_status	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/error_handler/error_handler.c:255:14:error_from_packet_status	32	static

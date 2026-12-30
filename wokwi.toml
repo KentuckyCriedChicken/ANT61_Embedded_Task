@@ -1,0 +1,14 @@
+[wokwi]
+version = 1
+
+[[mcu]]
+part = "board_a"
+firmware = "board_a/build/flasher_args.json"
+elf = "board_a/build/board_a.elf"
+rfc2217ServerPort = 4000
+
+[[mcu]]
+part = "board_b"
+firmware = "board_b/build/flasher_args.json"
+elf = "board_b/build/board_b.elf"
+rfc2217ServerPort = 4001

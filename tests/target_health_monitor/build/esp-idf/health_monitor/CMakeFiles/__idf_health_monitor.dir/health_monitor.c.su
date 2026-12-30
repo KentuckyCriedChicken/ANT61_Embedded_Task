@@ -1,0 +1,9 @@
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:4:17:sat_add	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:9:17:category_mask	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:19:23:current_state	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:28:13:valid_event	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:58:13:valid_diagnostic	48	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:69:13:record_diagnostic	48	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:90:17:health_init	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:101:17:health_record_event	64	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/health_monitor/health_monitor.c:164:17:health_snapshot	32	static

@@ -1,0 +1,4 @@
+﻿# cmake --build C:\Users\legion\AppData\Local\Temp\ant61-final-release
+[1/2] Building C object CMakeFiles/benchmark_packet_handling.dir/benchmark_packet_handling.c.obj
+[2/2] Linking C executable benchmark_packet_handling.exe
+Exit code: 0

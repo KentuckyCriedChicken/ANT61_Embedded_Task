@@ -1,0 +1,58 @@
+2026-12-27T11:08:38.4279366+03:00
+Test project C:/Users/legion/AppData/Local/Temp/ant61-integration-release
+      Start  1: crc16_contract
+ 1/10 Test  #1: crc16_contract ...................   Passed    0.06 sec
+      Start  2: crc16_reference
+ 2/10 Test  #2: crc16_reference ..................   Passed    0.26 sec
+      Start  3: cobs_contract
+ 3/10 Test  #3: cobs_contract ....................   Passed    0.06 sec
+      Start  4: cobs_reference
+ 4/10 Test  #4: cobs_reference ...................   Passed    0.28 sec
+      Start  5: packet_encode_contract
+ 5/10 Test  #5: packet_encode_contract ...........   Passed    0.06 sec
+      Start  6: packet_encode_reference
+ 6/10 Test  #6: packet_encode_reference ..........   Passed    0.19 sec
+      Start  7: packet_decode_contract
+ 7/10 Test  #7: packet_decode_contract ...........   Passed    0.05 sec
+      Start  8: packet_decode_reference
+ 8/10 Test  #8: packet_decode_reference ..........   Passed    0.21 sec
+      Start  9: packet_integration_contract
+ 9/10 Test  #9: packet_integration_contract ......   Passed    0.05 sec
+      Start 10: packet_integration_reference
+10/10 Test #10: packet_integration_reference .....   Passed    0.31 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Total Test time (real) =   1.77 sec
+Test project C:/Users/legion/AppData/Local/Temp/ant61-integration-san
+      Start  1: crc16_contract
+ 1/10 Test  #1: crc16_contract ...................   Passed    0.33 sec
+      Start  2: crc16_reference
+ 2/10 Test  #2: crc16_reference ..................   Passed    0.16 sec
+      Start  3: cobs_contract
+ 3/10 Test  #3: cobs_contract ....................   Passed    0.06 sec
+      Start  4: cobs_reference
+ 4/10 Test  #4: cobs_reference ...................   Passed    0.57 sec
+      Start  5: packet_encode_contract
+ 5/10 Test  #5: packet_encode_contract ...........   Passed    0.07 sec
+      Start  6: packet_encode_reference
+ 6/10 Test  #6: packet_encode_reference ..........   Passed    0.21 sec
+      Start  7: packet_decode_contract
+ 7/10 Test  #7: packet_decode_contract ...........   Passed    0.08 sec
+      Start  8: packet_decode_reference
+ 8/10 Test  #8: packet_decode_reference ..........   Passed    0.30 sec
+      Start  9: packet_integration_contract
+ 9/10 Test  #9: packet_integration_contract ......   Passed    0.08 sec
+      Start 10: packet_integration_reference
+10/10 Test #10: packet_integration_reference .....   Passed    0.61 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Total Test time (real) =   2.69 sec
+Wire (16) 07011012345678080103352B336FD700
+Decoded 01 10 12345678 0001 3
+1 PACKET_OK 5+3
+2 PACKET_ERR_CRC 5+3 unchanged
+3 PACKET_OK 10/2
+Maximum payload 128, wire 141
+7/7 PASS HELLO HELLO_ACK EXPR_REQUEST EXPR_RESULT EXPR_ERROR BUSY PROTOCOL_ERROR

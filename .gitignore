@@ -1,0 +1,3 @@
+board_*/build/
+board_*/sdkconfig
+board_*/sdkconfig.old

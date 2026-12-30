@@ -1,0 +1,6 @@
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=C:/Users/legion/Documents/ANT61_Embedded_Task/tests/target_communications/build/specs/picolibc.specs"
+-fno-rtti

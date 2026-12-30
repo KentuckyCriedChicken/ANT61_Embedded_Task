@@ -1,0 +1,4 @@
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/postfix_evaluator.c:10:24:report	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/postfix_evaluator.c:23:13:is_binary_operator	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/postfix_evaluator.c:31:13:is_unary_operator	32	static
+C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/postfix_evaluator.c:38:17:parser_evaluate_postfix	112	static

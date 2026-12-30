@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "expression_parser.c"
+        "tokenizer.c"
+        "shunting_yard.c"
+        "postfix_evaluator.c"
+    INCLUDE_DIRS
+        "include"
+    PRIV_INCLUDE_DIRS
+        "."
+)

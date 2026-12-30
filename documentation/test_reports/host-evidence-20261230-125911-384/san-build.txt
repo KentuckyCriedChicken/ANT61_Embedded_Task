@@ -1,0 +1,3 @@
+﻿# cmake --build C:\Users\legion\AppData\Local\Temp\ant61-final-san
+ninja: no work to do.
+Exit code: 0

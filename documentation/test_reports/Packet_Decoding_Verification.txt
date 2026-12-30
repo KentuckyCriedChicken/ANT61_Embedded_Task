@@ -1,0 +1,55 @@
+2026-12-26T17:46:53.8861107+03:00
+ninja: no work to do.
+Test project C:/Users/legion/AppData/Local/Temp/ant61-decode-release
+    Start 1: crc16_contract
+1/8 Test #1: crc16_contract ...................   Passed    0.01 sec
+    Start 2: crc16_reference
+2/8 Test #2: crc16_reference ..................   Passed    0.10 sec
+    Start 3: cobs_contract
+3/8 Test #3: cobs_contract ....................   Passed    0.01 sec
+    Start 4: cobs_reference
+4/8 Test #4: cobs_reference ...................   Passed    0.14 sec
+    Start 5: packet_encode_contract
+5/8 Test #5: packet_encode_contract ...........   Passed    0.01 sec
+    Start 6: packet_encode_reference
+6/8 Test #6: packet_encode_reference ..........   Passed    0.07 sec
+    Start 7: packet_decode_contract
+7/8 Test #7: packet_decode_contract ...........   Passed    0.02 sec
+    Start 8: packet_decode_reference
+8/8 Test #8: packet_decode_reference ..........   Passed    0.09 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =   0.46 sec
+ninja: no work to do.
+Test project C:/Users/legion/AppData/Local/Temp/ant61-decode-san
+    Start 1: crc16_contract
+1/8 Test #1: crc16_contract ...................   Passed    0.01 sec
+    Start 2: crc16_reference
+2/8 Test #2: crc16_reference ..................   Passed    0.07 sec
+    Start 3: cobs_contract
+3/8 Test #3: cobs_contract ....................   Passed    0.01 sec
+    Start 4: cobs_reference
+4/8 Test #4: cobs_reference ...................   Passed    0.29 sec
+    Start 5: packet_encode_contract
+5/8 Test #5: packet_encode_contract ...........   Passed    0.01 sec
+    Start 6: packet_encode_reference
+6/8 Test #6: packet_encode_reference ..........   Passed    0.10 sec
+    Start 7: packet_decode_contract
+7/8 Test #7: packet_decode_contract ...........   Passed    0.02 sec
+    Start 8: packet_decode_reference
+8/8 Test #8: packet_decode_reference ..........   Passed    0.11 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =   0.63 sec
+C:\Users\legion\AppData\Local\Temp\ant61-decode-release\test_packet_decode.exe --hex
+07011012345678080103352B336FD7
+07011012345678080103352B376FD7
+FF011012345678080103352B336FD7
+07021012345678080103352B336A48
+PACKET_OK 01 10 12345678 0001 3 35 2B 33
+PACKET_ERR_CRC unchanged
+PACKET_ERR_COBS unchanged
+PACKET_ERR_VERSION unchanged
+All four replies matched.

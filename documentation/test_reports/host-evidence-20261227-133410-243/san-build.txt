@@ -1,0 +1,28 @@
+﻿# cmake --build C:\Users\legion\AppData\Local\Temp\ant61-final-san
+[1/26] Building C object CMakeFiles/test_crc16.dir/test_crc16.c.obj
+[2/26] Building C object CMakeFiles/test_crc16.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/crc16.c.obj
+[3/26] Building C object CMakeFiles/test_cobs.dir/test_cobs.c.obj
+[4/26] Building C object CMakeFiles/test_cobs.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/cobs.c.obj
+[5/26] Building C object CMakeFiles/test_packet_encode.dir/test_packet_encode.c.obj
+[6/26] Building C object CMakeFiles/test_packet_encode.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/packet_handling.c.obj
+[7/26] Building C object CMakeFiles/test_packet_encode.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/crc16.c.obj
+[8/26] Building C object CMakeFiles/test_packet_encode.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/cobs.c.obj
+[9/26] Building C object CMakeFiles/test_packet_decode.dir/test_packet_decode.c.obj
+[10/26] Building C object CMakeFiles/test_packet_decode.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/packet_handling.c.obj
+[11/26] Building C object CMakeFiles/test_packet_decode.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/crc16.c.obj
+[12/26] Building C object CMakeFiles/test_packet_decode.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/cobs.c.obj
+[13/26] Building C object CMakeFiles/test_packet_integration.dir/test_packet_integration.c.obj
+[14/26] Building C object CMakeFiles/test_packet_integration.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/packet_handling.c.obj
+[15/26] Building C object CMakeFiles/test_packet_integration.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/crc16.c.obj
+[16/26] Building C object CMakeFiles/test_packet_integration.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/cobs.c.obj
+[17/26] Building C object CMakeFiles/benchmark_packet_handling.dir/benchmark_packet_handling.c.obj
+[18/26] Building C object CMakeFiles/benchmark_packet_handling.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/packet_handling.c.obj
+[19/26] Building C object CMakeFiles/benchmark_packet_handling.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/crc16.c.obj
+[20/26] Building C object CMakeFiles/benchmark_packet_handling.dir/C_/Users/legion/Documents/ANT61_Embedded_Task/components/packet_handling/cobs.c.obj
+[21/26] Linking C executable test_crc16.exe
+[22/26] Linking C executable test_cobs.exe
+[23/26] Linking C executable test_packet_encode.exe
+[24/26] Linking C executable test_packet_decode.exe
+[25/26] Linking C executable test_packet_integration.exe
+[26/26] Linking C executable benchmark_packet_handling.exe
+Exit code: 0
