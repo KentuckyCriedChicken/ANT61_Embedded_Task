@@ -1,6 +1,0 @@
-C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/tokenizer.c:5:13:is_space	32	static
-C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/tokenizer.c:10:13:is_digit	32	static
-C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/tokenizer.c:15:24:report	32	static
-C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/tokenizer.c:24:24:append	32	static
-C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/tokenizer.c:34:24:scan_decimal	64	static
-C:/Users/legion/Documents/ANT61_Embedded_Task/components/expression_parser/tokenizer.c:64:17:parser_tokenize	128	static

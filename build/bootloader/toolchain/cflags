@@ -1,6 +1,0 @@
-"-specs=C:/Users/legion/Documents/ANT61_Embedded_Task/build/bootloader/specs/picolibc.specs"
--Wno-frame-address
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero

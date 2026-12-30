@@ -1,3 +1,26 @@
 board_*/build/
 board_*/sdkconfig
 board_*/sdkconfig.old
+# ESP-IDF generated build directories
+**/build/
+**/build_*/
+**/managed_components/
+
+# Generated CMake and Ninja files
+**/CMakeFiles/
+**/CMakeCache.txt
+**/.ninja_log
+**/.ninja_deps
+
+# Compiled firmware artifacts
+*.elf
+*.bin
+*.map
+*.o
+*.obj
+*.a
+*.su
+
+# Python cache
+__pycache__/
+*.pyc

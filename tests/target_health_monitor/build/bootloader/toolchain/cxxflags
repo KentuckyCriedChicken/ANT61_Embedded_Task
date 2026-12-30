@@ -1,6 +1,0 @@
-"-specs=C:/Users/legion/Documents/ANT61_Embedded_Task/tests/target_health_monitor/build/bootloader/specs/picolibc.specs"
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
--fno-rtti
